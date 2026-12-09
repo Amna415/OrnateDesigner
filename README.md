@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ORNATE DESIGNS — Studio Website & Content Platform
 
 A complete, working business website for **Ornate Designs** (interior architecture, interior/exterior
@@ -129,3 +130,7 @@ npm run build
 Security notes: secrets live only in environment variables, passwords are bcrypt hashes, sessions are
 signed JWTs in `httpOnly`/`sameSite=lax`/`secure` cookies, `/admin/*` is guarded by middleware **and**
 each API handler re-checks the session, and login/upload/inquiry endpoints are rate limited.
+=======
+# OrnateDesigner
+Interior designer website
+>>>>>>> aaa1cebcced752675ecd809b21b16ae989beea8b
