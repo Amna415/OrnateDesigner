@@ -1,0 +1,42 @@
+{
+  "name": "ornate",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A complete, working business website for **Ornate Designs** (interior architecture, interior/exterior design and 3D visualisation), with a public marketing site and a private admin dashboard that controls every word, project and inquiry.",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cloudinary": "^2.11.0",
+    "dotenv": "17.3.1",
+    "framer-motion": "^15.0.2",
+    "jose": "^6.3.1",
+    "lucide-react": "^1.89.0",
+    "mongodb": "^7.10.0",
+    "next": "16.4.6",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.1.17",
+    "@types/node": "22.19.15",
+    "@types/pg": "8.18.0",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "eslint": "9.39.4",
+    "eslint-config-next": "16.4.6",
+    "postcss": "8.5.23",
+    "tailwindcss": "4.1.17",
+    "typescript": "5.9.3"
+  }
+}
